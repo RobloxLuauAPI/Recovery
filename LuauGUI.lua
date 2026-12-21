@@ -1,3 +1,4 @@
+-- ver 1.2
 wait(10)
 if game.ReplicatedStorage:FindFirstChild("Auth") and game.Players.LocalPlayer.UserId == game.ReplicatedStorage:FindFirstChild("Auth").Value then
 -- Instances: 20 | Scripts: 4 | Modules: 0 | Tags: 0
