@@ -4,6 +4,7 @@ if game.ReplicatedStorage:FindFirstChild("Auth") and game.Players.LocalPlayer.Us
 -- Instances: 20 | Scripts: 4 | Modules: 0 | Tags: 0
 -- StarterGui.ScreenGui
 local ScreenGui = Instance.new("ScreenGui");
+ScreenGui.ResetOnSpawn = false
 -- StarterGui.ScreenGui.Frame
 local Frame = Instance.new("Frame");
 -- StarterGui.ScreenGui.Frame.Frame
